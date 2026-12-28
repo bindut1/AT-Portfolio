@@ -407,6 +407,13 @@ a {
   margin-top: 0.22em;
 }
 
+/* "EXPERIENCE" is wider than any Vietnamese line: keep it clear of the jobs. */
+@media (min-width: 1101px) {
+  :lang(en) .experience__title {
+    font-size: calc(104 * var(--u));
+  }
+}
+
 .jobs {
   /* the experience list keeps its original, smaller size */
   font-size: calc(17.4 * var(--u));

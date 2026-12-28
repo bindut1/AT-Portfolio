@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nguyễn Lê Anh Thư — Portfolio</title>
-  <meta name="description" content="Portfolio của Anh Thư — SEO Content Writer, Content Creator & Marketing, sinh viên Kinh doanh Quốc tế tại Đại học Greenwich Việt Nam.">
+  <title data-i18n="meta.title">Nguyễn Lê Anh Thư — Portfolio</title>
+  <meta name="description" content="Portfolio của Anh Thư — SEO Content Writer, Content Creator & Marketing, sinh viên Kinh doanh Quốc tế tại Đại học Greenwich Việt Nam." data-i18n-attr="content:meta.description">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@700&family=Be+Vietnam+Pro:wght@300;400;600;800&family=Inter:wght@300;400&display=swap" rel="stylesheet">
@@ -12,10 +12,10 @@
   <link rel="canonical" href="https://bindut1.github.io/AT-Portfolio/">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://bindut1.github.io/AT-Portfolio/">
-  <meta property="og:title" content="Nguyễn Lê Anh Thư — Portfolio">
+  <meta property="og:title" content="Nguyen Le Anh Thu — Portfolio">
   <meta property="og:description" content="SEO Content Writer · Content Creator · Marketing">
   <meta property="og:image" content="https://bindut1.github.io/AT-Portfolio/assets/images/hello.webp">
-  <meta property="og:locale" content="vi_VN">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">
   {
@@ -32,13 +32,14 @@
   }
   </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ff6b4a'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Impact,Arial Narrow,sans-serif' font-size='30' fill='%231f4e8c'%3EAT%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/styles.css?v=31">
-  <link rel="stylesheet" href="css/motion.css?v=31">
+  <link rel="stylesheet" href="css/styles.css?v=32">
+  <link rel="stylesheet" href="css/motion.css?v=32">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="js/main.js?v=31" defer></script>
+  <script src="js/i18n.js?v=32" defer></script>
+  <script src="js/main.js?v=32" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#hello">Bỏ qua tới nội dung</a>
+  <a class="skip-link" href="#hello" data-i18n="a11y.skip">Bỏ qua tới nội dung</a>
 
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
@@ -61,27 +62,31 @@
   </svg>
 
   <header class="site-nav" data-site-nav>
-    <a class="site-nav__brand" href="#home" aria-label="Về đầu trang">Anh Thư</a>
-    <nav class="site-nav__links" aria-label="Các mục">
-      <a href="#about" data-nav-link="about">Về mình</a>
-      <a href="#skills" data-nav-link="skills">Kỹ năng</a>
-      <a href="#experience" data-nav-link="experience">Kinh nghiệm</a>
-      <a href="#projects" data-nav-link="projects">Dự án</a>
+    <a class="site-nav__brand" href="#home" aria-label="Về đầu trang" data-i18n-attr="aria-label:a11y.top" data-i18n="nav.brand">Anh Thư</a>
+    <nav class="site-nav__links" aria-label="Các mục" data-i18n-attr="aria-label:a11y.sections">
+      <a href="#about" data-nav-link="about" data-i18n="nav.about">Về mình</a>
+      <a href="#skills" data-nav-link="skills" data-i18n="nav.skills">Kỹ năng</a>
+      <a href="#experience" data-nav-link="experience" data-i18n="nav.experience">Kinh nghiệm</a>
+      <a href="#projects" data-nav-link="projects" data-i18n="nav.projects">Dự án</a>
     </nav>
-    <a class="site-nav__cta" href="#contact" data-nav-link="contact">Liên hệ</a>
-    <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu" data-menu-toggle>
+    <div class="lang-switch" role="group" aria-label="Ngôn ngữ" data-i18n-attr="aria-label:a11y.language">
+      <button type="button" data-lang="vi" lang="vi" aria-label="VI – Tiếng Việt" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" lang="en" aria-label="EN – English" aria-pressed="false">EN</button>
+    </div>
+    <a class="site-nav__cta" href="#contact" data-nav-link="contact" data-i18n="nav.contact">Liên hệ</a>
+    <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Mở menu" data-label-open="Mở menu" data-label-close="Đóng menu" data-i18n-attr="data-label-open:a11y.menuOpen;data-label-close:a11y.menuClose" data-menu-toggle>
       <span></span><span></span>
     </button>
   </header>
 
   <div class="mobile-menu" id="mobile-menu" data-mobile-menu aria-hidden="true">
-    <nav class="mobile-menu__links" aria-label="Các mục">
-      <a href="#hello" data-nav-link="hello"><small>01</small>Xin chào</a>
-      <a href="#about" data-nav-link="about"><small>02</small>Về mình</a>
-      <a href="#skills" data-nav-link="skills"><small>03</small>Học vấn &amp; Kỹ năng</a>
-      <a href="#experience" data-nav-link="experience"><small>04</small>Kinh nghiệm</a>
-      <a href="#projects" data-nav-link="projects"><small>05</small>Dự án tiêu biểu</a>
-      <a href="#contact" data-nav-link="contact"><small>06</small>Liên hệ</a>
+    <nav class="mobile-menu__links" aria-label="Các mục" data-i18n-attr="aria-label:a11y.sections">
+      <a href="#hello" data-nav-link="hello"><small>01</small><span data-i18n="nav.hello">Xin chào</span></a>
+      <a href="#about" data-nav-link="about"><small>02</small><span data-i18n="nav.about">Về mình</span></a>
+      <a href="#skills" data-nav-link="skills"><small>03</small><span data-i18n="nav.education">Học vấn &amp; Kỹ năng</span></a>
+      <a href="#experience" data-nav-link="experience"><small>04</small><span data-i18n="nav.experience">Kinh nghiệm</span></a>
+      <a href="#projects" data-nav-link="projects"><small>05</small><span data-i18n="nav.featured">Dự án tiêu biểu</span></a>
+      <a href="#contact" data-nav-link="contact"><small>06</small><span data-i18n="nav.contact">Liên hệ</span></a>
     </nav>
     <div class="mobile-menu__footer">
       <a href="mailto:anhthu2005qs@gmail.com">anhthu2005qs@gmail.com</a>
@@ -94,9 +99,9 @@
     <!-- 1. Cover -->
     <section class="section cover" id="home" data-nav-section="home">
       <img class="cover__bg" src="assets/images/motion-bg.webp" alt="" aria-hidden="true" data-parallax="0.06">
-      <h1 class="cover__title" data-split aria-label="Nguyễn Lê Anh Thư — Portfolio">Portfolio</h1>
-      <img class="cover__person" src="assets/images/hero-cutout.webp" alt="Anh Thư khoanh tay, mỉm cười" width="898" height="1599" fetchpriority="high">
-      <a class="cover__scroll" href="#hello" aria-label="Cuộn xuống phần giới thiệu"><span></span></a>
+      <h1 class="cover__title" data-split aria-label="Nguyễn Lê Anh Thư — Portfolio" data-i18n-attr="aria-label:meta.title">Portfolio</h1>
+      <img class="cover__person" src="assets/images/hero-cutout.webp" alt="Anh Thư khoanh tay, mỉm cười" data-i18n-attr="alt:alt.cover" width="898" height="1599" fetchpriority="high">
+      <a class="cover__scroll" href="#hello" aria-label="Cuộn xuống phần giới thiệu" data-i18n-attr="aria-label:a11y.scroll"><span></span></a>
     </section>
 
     <!-- 2. Hello -->
@@ -104,10 +109,10 @@
 
       <div class="abs fig hello__fig" style="--x:735;--y:0;--w:631;--h:768">
         <span class="abs circle" style="--x:180;--y:246;--w:374"></span>
-        <img class="abs fig__img" style="--x:0;--y:-163;--w:735;--h:1040" src="assets/images/hello.webp" alt="Anh Thư trong bộ jumpsuit denim, đeo túi tote" loading="lazy">
+        <img class="abs fig__img" style="--x:0;--y:-163;--w:735;--h:1040" src="assets/images/hello.webp" alt="Anh Thư trong bộ jumpsuit denim, đeo túi tote" data-i18n-attr="alt:alt.hello" loading="lazy">
       </div>
 
-      <h2 class="abs title hello__title" style="--x:77;--y:169;--w:560">Xin chào,<br>mình là<br>Anh Thư</h2>
+      <h2 class="abs title hello__title" style="--x:77;--y:169;--w:560" data-i18n="hello.title">Xin chào,<br>mình là<br>Anh Thư</h2>
       <p class="abs hello__role" style="--x:77;--y:578;--w:400">Content Creator | Marketing</p>
       <ul class="abs hello__meta" style="--x:77;--y:668;--w:700">
         <li><a href="mailto:anhthu2005qs@gmail.com">anhthu2005qs@gmail.com</a></li>
@@ -123,15 +128,15 @@
       <div class="abs fig about__fig" style="--x:0;--y:0;--w:600;--h:768">
         <span class="abs circle" style="--x:41;--y:233;--w:492"></span>
         <svg class="abs deco-plane" style="--x:77;--y:107;--w:242;--h:252" aria-hidden="true"><use href="#plane"/></svg>
-        <img class="abs fig__img" style="--x:-9;--y:-141;--w:608;--h:913" src="assets/images/about.webp" alt="Anh Thư cầm điện thoại, mặc áo trắng" loading="lazy">
+        <img class="abs fig__img" style="--x:-9;--y:-141;--w:608;--h:913" src="assets/images/about.webp" alt="Anh Thư cầm điện thoại, mặc áo trắng" data-i18n-attr="alt:alt.about" loading="lazy">
       </div>
 
       <svg class="abs deco-clip deco-clip--lg" style="--x:478;--y:118;--w:136;--h:198" aria-hidden="true"><use href="#clip"/></svg>
-      <h2 class="abs title" style="--x:611;--y:150;--w:520">Về mình</h2>
+      <h2 class="abs title" style="--x:611;--y:150;--w:520" data-i18n="about.title">Về mình</h2>
       <div class="abs about__copy" style="--x:621;--y:305;--w:665">
-        <p class="text">Xin chào, mình là Anh Thư, một SEO Content Writer và sinh viên năm cuối ngành Kinh doanh Quốc tế tại Đại học Greenwich Việt Nam (tốt nghiệp 2027). Từ năm 2021, mình làm việc với vai trò freelancer và vừa kết thúc kỳ thực tập ở vị trí viết nội dung SEO tại TOS. Mình thích biến dữ liệu tìm kiếm thành những bài viết vừa hữu ích với người đọc, vừa đạt thứ hạng cao trên Google.</p>
-        <p class="text">Mình có kinh nghiệm nghiên cứu từ khóa, phân tích search intent, lên outline và tối ưu on-page cho nhiều dạng nội dung. Mình mong muốn được đồng hành cùng một đội ngũ marketing để tiếp tục học hỏi và tạo ra những nội dung mang lại kết quả thật.</p>
-        <p class="text">Portfolio này tổng hợp những dự án mình tự hào nhất. Hy vọng bạn sẽ tìm thấy điều mình có thể mang lại cho đội ngũ của bạn.</p>
+        <p class="text" data-i18n="about.p1">Xin chào, mình là Anh Thư, một SEO Content Writer và sinh viên năm cuối ngành Kinh doanh Quốc tế tại Đại học Greenwich Việt Nam (tốt nghiệp 2027). Từ năm 2021, mình làm việc với vai trò freelancer và vừa kết thúc kỳ thực tập ở vị trí viết nội dung SEO tại TOS. Mình thích biến dữ liệu tìm kiếm thành những bài viết vừa hữu ích với người đọc, vừa đạt thứ hạng cao trên Google.</p>
+        <p class="text" data-i18n="about.p2">Mình có kinh nghiệm nghiên cứu từ khóa, phân tích search intent, lên outline và tối ưu on-page cho nhiều dạng nội dung. Mình mong muốn được đồng hành cùng một đội ngũ marketing để tiếp tục học hỏi và tạo ra những nội dung mang lại kết quả thật.</p>
+        <p class="text" data-i18n="about.p3">Portfolio này tổng hợp những dự án mình tự hào nhất. Hy vọng bạn sẽ tìm thấy điều mình có thể mang lại cho đội ngũ của bạn.</p>
       </div>
     </section>
 
@@ -140,30 +145,30 @@
       <img class="abs sun sun--center" style="--x:380;--y:125;--w:577" src="assets/images/sun-swirl.webp" alt="" aria-hidden="true" loading="lazy">
 
       <div class="abs block" style="--x:77;--y:175;--w:560">
-        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg>Học vấn</h2>
+        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg><span data-i18n="edu.title">Học vấn</span></h2>
         <p class="block__strong">University of Greenwich Vietnam</p>
-        <p class="block__sub">Kinh doanh Quốc tế</p>
+        <p class="block__sub" data-i18n="edu.major">Kinh doanh Quốc tế</p>
       </div>
 
       <div class="abs block" style="--x:90;--y:458;--w:540">
-        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg>Chứng chỉ</h2>
+        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg><span data-i18n="cert.title">Chứng chỉ</span></h2>
         <p class="block__sub block__sub--cert">IELTS 6.0</p>
       </div>
 
       <div class="abs block" style="--x:683;--y:162;--w:600">
-        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg>Kỹ năng</h2>
+        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg><span data-i18n="skills.title">Kỹ năng</span></h2>
         <ul class="pills">
-          <li>Nghiên cứu từ khóa</li>
-          <li>Thiết kế cơ bản</li>
-          <li>Lên outline bài viết</li>
+          <li data-i18n="skills.keyword">Nghiên cứu từ khóa</li>
+          <li data-i18n="skills.design">Thiết kế cơ bản</li>
+          <li data-i18n="skills.outline">Lên outline bài viết</li>
           <li>Research</li>
-          <li>Phân tích đối thủ</li>
-          <li>Phân tích dữ liệu</li>
+          <li data-i18n="skills.competitor">Phân tích đối thủ</li>
+          <li data-i18n="skills.data">Phân tích dữ liệu</li>
         </ul>
       </div>
 
       <div class="abs block" style="--x:683;--y:458;--w:600">
-        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg>Công cụ</h2>
+        <h2 class="block__title"><svg class="deco-clip" aria-hidden="true"><use href="#clip"/></svg><span data-i18n="tools.title">Công cụ</span></h2>
         <ul class="tools">
           <li><img src="assets/images/tools/canva.png" alt="Canva" title="Canva" width="79" height="79" loading="lazy"></li>
           <li><img src="assets/images/tools/capcut.png" alt="CapCut" title="CapCut" width="95" height="72" loading="lazy"></li>
@@ -181,37 +186,37 @@
         <span class="abs circle" style="--x:-72;--y:138;--w:330"></span>
         <svg class="abs deco-plane" style="--x:137;--y:10;--w:242;--h:252" aria-hidden="true"><use href="#plane"/></svg>
       </div>
-      <h2 class="abs title experience__title" style="--x:93;--y:158;--w:480"><span class="ln">Kinh</span> <span class="ln">nghiệm</span> <span class="ln ln--gap">làm việc</span></h2>
+      <h2 class="abs title experience__title" style="--x:93;--y:158;--w:480" data-i18n="exp.title"><span class="ln">Kinh</span> <span class="ln">nghiệm</span> <span class="ln ln--gap">làm việc</span></h2>
 
       <div class="abs jobs" style="--x:560;--y:146;--w:730">
         <article class="job">
-          <header class="job__head"><h3>Thực tập sinh Content SEO – TopOnSeek</h3><p>8/2026 – 10/2026</p></header>
+          <header class="job__head"><h3 data-i18n="exp.tos.role">Thực tập sinh Content SEO – TopOnSeek</h3><p data-i18n="exp.tos.date">8/2026 – 10/2026</p></header>
           <ul>
-            <li>Viết các bài chuẩn SEO cho Uniqlo, bám sát từ khóa mục tiêu và hướng dẫn SEO.</li>
-            <li>Xây dựng dàn ý nội dung theo từ khóa để định hướng cấu trúc và nội dung bài viết.</li>
-            <li>Kiểm soát chất lượng (QC) bài viết, đảm bảo đạt tiêu chuẩn về nội dung và SEO.</li>
-            <li>Cập nhật, viết lại các bài hiện có để phù hợp hơn với các thực hành SEO tốt nhất.</li>
+            <li data-i18n="exp.tos.1">Viết các bài chuẩn SEO cho Uniqlo, bám sát từ khóa mục tiêu và hướng dẫn SEO.</li>
+            <li data-i18n="exp.tos.2">Xây dựng dàn ý nội dung theo từ khóa để định hướng cấu trúc và nội dung bài viết.</li>
+            <li data-i18n="exp.tos.3">Kiểm soát chất lượng (QC) bài viết, đảm bảo đạt tiêu chuẩn về nội dung và SEO.</li>
+            <li data-i18n="exp.tos.4">Cập nhật, viết lại các bài hiện có để phù hợp hơn với các thực hành SEO tốt nhất.</li>
           </ul>
         </article>
         <article class="job">
-          <header class="job__head"><h3>Freelance SEO Content Writer</h3><p>2021 – Hiện tại</p></header>
+          <header class="job__head"><h3>Freelance SEO Content Writer</h3><p data-i18n="exp.free.date">2021 – Hiện tại</p></header>
           <ul>
-            <li>Viết các bài chuẩn SEO cho nhiều ngành và chủ đề khác nhau.</li>
-            <li>Điều chỉnh nội dung theo từng chủ đề và yêu cầu từ khóa của mỗi dự án.</li>
+            <li data-i18n="exp.free.1">Viết các bài chuẩn SEO cho nhiều ngành và chủ đề khác nhau.</li>
+            <li data-i18n="exp.free.2">Điều chỉnh nội dung theo từng chủ đề và yêu cầu từ khóa của mỗi dự án.</li>
           </ul>
         </article>
         <article class="job">
-          <header class="job__head"><h3>Giáo viên Tiếng Anh – Kyna English</h3><p>2023 – Hiện tại</p></header>
+          <header class="job__head"><h3 data-i18n="exp.kyna.role">Giáo viên Tiếng Anh – Kyna English</h3><p data-i18n="exp.kyna.date">2023 – Hiện tại</p></header>
           <ul>
-            <li>Dạy tiếng Anh trực tuyến cho học viên từ trẻ em đến người lớn, điều chỉnh cách giảng dạy phù hợp với từng độ tuổi.</li>
-            <li>Giảng dạy nhằm phát triển kỹ năng giao tiếp tiếng Anh của học viên.</li>
+            <li data-i18n="exp.kyna.1">Dạy tiếng Anh trực tuyến cho học viên từ trẻ em đến người lớn, điều chỉnh cách giảng dạy phù hợp với từng độ tuổi.</li>
+            <li data-i18n="exp.kyna.2">Giảng dạy nhằm phát triển kỹ năng giao tiếp tiếng Anh của học viên.</li>
           </ul>
         </article>
         <article class="job">
-          <header class="job__head"><h3>Cộng tác viên Tuyển sinh – Greenwich Việt Nam</h3><p>2023 – 2025</p></header>
+          <header class="job__head"><h3 data-i18n="exp.gre.role">Cộng tác viên Tuyển sinh – Greenwich Việt Nam</h3><p>2023 – 2025</p></header>
           <ul>
-            <li>Đăng nội dung quảng bá trên các kênh mạng xã hội để thu hút thí sinh tiềm năng.</li>
-            <li>Tư vấn tuyển sinh cho học sinh THPT tại các trường đối tác, giới thiệu các chương trình đào tạo của trường.</li>
+            <li data-i18n="exp.gre.1">Đăng nội dung quảng bá trên các kênh mạng xã hội để thu hút thí sinh tiềm năng.</li>
+            <li data-i18n="exp.gre.2">Tư vấn tuyển sinh cho học sinh THPT tại các trường đối tác, giới thiệu các chương trình đào tạo của trường.</li>
           </ul>
         </article>
       </div>
@@ -224,7 +229,7 @@
         <span class="abs circle" style="--x:181;--y:97;--w:532"></span>
         <img class="abs fig__img fig__img--flip" style="--x:0;--y:-245;--w:661;--h:992" src="assets/images/featured-bag.webp" alt="" aria-hidden="true" loading="lazy">
       </div>
-      <h2 class="abs title featured__title" style="--x:700;--y:202;--w:589">Dự án<br>tiêu biểu</h2>
+      <h2 class="abs title featured__title" style="--x:700;--y:202;--w:589" data-i18n="featured.title">Dự án<br>tiêu biểu</h2>
     </section>
 
     <!-- 7. Project 1 -->
@@ -234,14 +239,14 @@
       <div class="abs fig project__fig" style="--x:0;--y:0;--w:560;--h:768">
         <span class="abs circle" style="--x:-52;--y:122;--w:572"></span>
         <svg class="abs deco-plane" style="--x:183;--y:44;--w:242;--h:252" aria-hidden="true"><use href="#plane"/></svg>
-        <img class="abs fig__img" style="--x:-24;--y:8;--w:571;--h:857" src="assets/images/project-1.webp" alt="Anh Thư ngồi bên laptop" loading="lazy">
+        <img class="abs fig__img" style="--x:-24;--y:8;--w:571;--h:857" src="assets/images/project-1.webp" alt="Anh Thư ngồi bên laptop" data-i18n-attr="alt:alt.project1" loading="lazy">
       </div>
 
-      <h2 class="abs title" style="--x:612;--y:140;--w:520">Dự án 1</h2>
+      <h2 class="abs title" style="--x:612;--y:140;--w:520" data-i18n="p1.title">Dự án 1</h2>
       <div class="abs project__copy" style="--x:613;--y:303;--w:665">
-        <h3 class="project__heading">Tối ưu và revamp nội dung SEO tại TOS</h3>
-        <p class="text text--loose">Trong thời gian thực tập tại TOS, mình phụ trách lên outline, viết bài và theo dõi ranking để cải thiện thứ hạng tìm kiếm. Nổi bật là dự án revamp bài viết với từ khóa “noel”: mình rà soát lại nội dung, tối ưu cấu trúc và on-page, đưa bài lên top 1 Google.</p>
-        <p class="text text--loose">Các bài viết bên dưới đều do mình lên outline và viết:</p>
+        <h3 class="project__heading" data-i18n="p1.heading">Tối ưu và revamp nội dung SEO tại TOS</h3>
+        <p class="text text--loose" data-i18n="p1.text">Trong thời gian thực tập tại TOS, mình phụ trách lên outline, viết bài và theo dõi ranking để cải thiện thứ hạng tìm kiếm. Nổi bật là dự án revamp bài viết với từ khóa “noel”: mình rà soát lại nội dung, tối ưu cấu trúc và on-page, đưa bài lên top 1 Google.</p>
+        <p class="text text--loose" data-i18n="p1.links">Các bài viết bên dưới đều do mình lên outline và viết:</p>
         <ul class="links">
           <li><a href="https://www.uniqlo.com/vn/vi/news/topics/2025110501/" target="_blank" rel="noopener">https://www.uniqlo.com/vn/vi/<wbr>news/topics/2025110501/</a></li>
           <li><a href="https://www.uniqlo.com/vn/vi/news/topics/2026090802/" target="_blank" rel="noopener">https://www.uniqlo.com/vn/vi/<wbr>news/topics/2026090802/</a></li>
@@ -261,13 +266,13 @@
       <div class="abs fig project__fig" style="--x:100;--y:0;--w:640;--h:768">
         <span class="abs circle" style="--x:30;--y:230;--w:528"></span>
         <svg class="abs deco-plane" style="--x:108;--y:57;--w:242;--h:252" aria-hidden="true"><use href="#plane"/></svg>
-        <img class="abs fig__img" style="--x:77;--y:46;--w:542;--h:722" src="assets/images/project-2.webp" alt="Anh Thư đeo kính râm, váy trắng" loading="lazy">
+        <img class="abs fig__img" style="--x:77;--y:46;--w:542;--h:722" src="assets/images/project-2.webp" alt="Anh Thư đeo kính râm, váy trắng" data-i18n-attr="alt:alt.project2" loading="lazy">
       </div>
 
-      <h2 class="abs title project__title--two" style="--x:75;--y:126;--w:500">Dự án 2</h2>
+      <h2 class="abs title project__title--two" style="--x:75;--y:126;--w:500" data-i18n="p2.title">Dự án 2</h2>
       <div class="abs project__copy" style="--x:683;--y:330;--w:605">
-        <h3 class="project__heading">Xây dựng backlink và đăng bài cho Similac</h3>
-        <p class="text">Trong thời gian thực tập tại TOS, mình phụ trách mảng off-page SEO cho dự án Similac: tìm kiếm và làm việc với các website phù hợp để đăng bài, xây dựng backlink trỏ về website. Mình chọn trang đăng theo mức độ liên quan về chủ đề và chất lượng, đảm bảo nội dung đăng tải tự nhiên, đúng định hướng thương hiệu.</p>
+        <h3 class="project__heading" data-i18n="p2.heading">Xây dựng backlink và đăng bài cho Similac</h3>
+        <p class="text" data-i18n="p2.text">Trong thời gian thực tập tại TOS, mình phụ trách mảng off-page SEO cho dự án Similac: tìm kiếm và làm việc với các website phù hợp để đăng bài, xây dựng backlink trỏ về website. Mình chọn trang đăng theo mức độ liên quan về chủ đề và chất lượng, đảm bảo nội dung đăng tải tự nhiên, đúng định hướng thương hiệu.</p>
       </div>
     </section>
 
@@ -278,15 +283,15 @@
       <div class="abs fig contact__fig" style="--x:0;--y:0;--w:560;--h:768">
         <span class="abs circle" style="--x:41;--y:233;--w:492"></span>
         <svg class="abs deco-plane" style="--x:77;--y:107;--w:242;--h:252" aria-hidden="true"><use href="#plane"/></svg>
-        <img class="abs fig__img" style="--x:-81;--y:-116;--w:736;--h:885" src="assets/images/contact.webp" alt="Anh Thư vẫy tay chào" loading="lazy">
+        <img class="abs fig__img" style="--x:-81;--y:-116;--w:736;--h:885" src="assets/images/contact.webp" alt="Anh Thư vẫy tay chào" data-i18n-attr="alt:alt.contact" loading="lazy">
       </div>
 
       <div class="abs contact__card" style="--x:558;--y:188;--w:731;--h:469">
-        <h2 class="contact__title">Liên hệ</h2>
+        <h2 class="contact__title" data-i18n="contact.title">Liên hệ</h2>
         <ul class="contact__list">
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
-            <a href="tel:+84935655315"><span class="sr-only">Điện thoại: </span>(+84) 935 655 315</a>
+            <a href="tel:+84935655315"><span class="sr-only" data-i18n="a11y.phone">Điện thoại: </span>(+84) 935 655 315</a>
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v.3l-10 6.4L2 5.8zm0 2.7 9.46 6.06a1 1 0 0 0 1.08 0L22 8.2v10.3a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5z"/></svg>
@@ -298,7 +303,7 @@
           </li>
           <li>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 21.5s-7-6.3-7-11.8a7 7 0 0 1 14 0c0 5.5-7 11.8-7 11.8z"/><circle cx="12" cy="9.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-            <span><span class="sr-only">Địa chỉ: </span>Hoa Cuong, Da Nang</span>
+            <span><span class="sr-only" data-i18n="a11y.address">Địa chỉ: </span>Hoa Cuong, Da Nang</span>
           </li>
         </ul>
       </div>
@@ -314,7 +319,7 @@
 
   </main>
 
-  <a class="to-top" href="#home" aria-label="Về đầu trang" data-to-top>
+  <a class="to-top" href="#home" aria-label="Về đầu trang" data-i18n-attr="aria-label:a11y.top" data-to-top>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </a>
 </body>

@@ -113,11 +113,18 @@
   const progress = document.querySelector('.scroll-progress span');
   const toTop = document.querySelector('[data-to-top]');
 
+  // The labels are translated by i18n.js through the data attributes.
+  const labelToggle = () => {
+    const open = root.classList.contains('menu-open');
+    toggle.setAttribute('aria-label', open ? toggle.dataset.labelClose : toggle.dataset.labelOpen);
+  };
+  labelToggle();
+
   const setMenu = (open) => {
     if (open) nav.classList.remove('is-hidden');
     root.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Đóng menu' : 'Mở menu');
+    labelToggle();
     menu.setAttribute('aria-hidden', String(!open));
   };
 
@@ -201,6 +208,12 @@
     { passive: true }
   );
   window.addEventListener('resize', onScroll);
+  document.addEventListener('languagechange', () => {
+    labelToggle();
+    // The page height changed: don't read that as scrolling and hide the nav.
+    lastY = window.scrollY;
+    onScroll();
+  });
   mobileQuery.addEventListener('change', () => parallaxEls.forEach((img) => (img.style.translate = '')));
   onScroll();
 })();
