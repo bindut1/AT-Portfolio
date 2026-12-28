@@ -33,10 +33,19 @@ against the box width via `--fw`).
 index.html             markup, one <section> per Canva page
 css/styles.css         artboard system, typography, components, mobile layout
 css/motion.css         navigation, intro + scroll animations, back-to-top
+js/i18n.js             Vietnamese / English switcher and the English texts
 js/main.js             letter split, scroll reveal, parallax, active nav, mobile menu
 assets/images/         photos/textures exported from the Canva design (WebP)
 assets/images/tools/   tool logos (Canva, CapCut, ChatGPT, TikTok)
 ```
+
+## Languages
+
+The header has a VI | EN switch. English is the default. The
+Vietnamese texts live in `index.html`; the English ones are in `js/i18n.js`, matched by `data-i18n` /
+`data-i18n-attr` keys. When editing a Vietnamese text, update the English entry
+with the same key. The choice is remembered, and `?lang=vi` links straight to
+the Vietnamese version.
 
 ## Motion & navigation
 

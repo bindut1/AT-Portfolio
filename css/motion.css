@@ -159,6 +159,43 @@ html {
   background: var(--orange-dark);
 }
 
+/* Language switch: VI | EN */
+.lang-switch {
+  display: none;
+  margin-left: 6px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(31, 78, 140, 0.1);
+}
+
+/* Needs JavaScript, so it only shows when scripts run. */
+.js .lang-switch {
+  display: flex;
+}
+
+.lang-switch button {
+  min-width: 36px;
+  height: 32px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--blue);
+  font: 600 12px/1 var(--font-body);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.lang-switch button:hover {
+  background: rgba(31, 78, 140, 0.1);
+}
+
+.lang-switch button[aria-pressed="true"] {
+  background: var(--blue);
+  color: #fff;
+}
+
 .site-nav__toggle {
   display: none;
   position: relative;
@@ -307,7 +344,7 @@ html {
     display: none;
   }
 
-  .site-nav__cta {
+  .lang-switch {
     margin-left: auto;
   }
 
